@@ -9,7 +9,7 @@
 | Column Name | Type | Key | Null | Default | Comment
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | id | int (10) | Yes | No |
-| tag | varchar (100) |
+| tag | varchar (100) | | No |
 
 **id**
 * ID of the account, is in [account](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id)
