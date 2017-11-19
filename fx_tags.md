@@ -12,7 +12,7 @@
 | tag | varchar (100) |
 
 **id**
-* ID of the account, is in [id](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id)
+* ID of the account, is in [account](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id)
 
 **tag**
 * 4 Assigned random numbers
