@@ -9,7 +9,8 @@
 | country_code | varchar (2) | | No | '' | 
 | country_name | varchar (100) | | No | '' |
 
-1. **country_code **
+**country_code**
 * Unique code of the country.
-1. **country_name **
+
+**country_name**
 * Country name
