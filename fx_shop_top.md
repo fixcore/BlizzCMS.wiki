@@ -9,6 +9,6 @@
 | id | int (10) | Yes | No | | Autoincrementable |
 | id_shop | int (11) | | No |
 
-**id_shop **
+**id_shop**
 * Product Id
 > It can be obtained from [fx_shop](https://github.com/fixcore/BlizzCMS/wiki/fx_shop)
