@@ -1,4 +1,4 @@
-## fx_events
+## fx_news
 
 >Here the news is hosted.
 
