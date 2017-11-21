@@ -1,8 +1,6 @@
 ## fx_news_comments
 
->Here you will take the best items from the store
-
->The system will take maximum 10 products and is ordered from highest to lowest by ID
+>Here the comments of the news are saved
 
 | Column Name | Type | Key | Null | Default | Comment
 | ------ | ------ | ------ | ------ | ------ | ------ |
