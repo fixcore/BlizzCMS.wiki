@@ -11,4 +11,4 @@
 
 **id_shop**
 * Product Id
-> It can be obtained from [fx_shop](https://github.com/fixcore/BlizzCMS/wiki/fx_shop)
+> It can be obtained from [account](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id)
