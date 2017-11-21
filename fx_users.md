@@ -16,6 +16,7 @@
 | month | int (10) | | No |
 | day | int (10) | | No |
 | date | int (10) | | No |
+| profile | varchar (100) | | No | default.jpg |
 
 **id**
 * ID of the account, is in [account](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id).
@@ -51,3 +52,7 @@
 **date**
 * Registration date - It will be taken from the registry.
 > Timestamp must be used
+
+**profile**
+* Name of the image file
+> It is obtained from assets/images/profiles
