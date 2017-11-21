@@ -9,7 +9,8 @@
 
 **id**
 * ID user.
-> It can be obtained from (fx_user)[https://github.com/fixcore/BlizzCMS/wiki/fx_users]
+* It can be obtained from [account](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id)
+
 
 **permission**
 * 1 = Can join to AdminPanel
