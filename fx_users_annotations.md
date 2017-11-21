@@ -10,7 +10,7 @@
 | date | int (10) | | No |
 
 **iduser**
-* ID of the person who comments. It is taken from [fx_users](https://github.com/fixcore/BlizzCMS/wiki/fx_users)
+* ID of the person. It is taken from [account](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130004/account#account-id)
 
 **annotation**
 * Annotation
